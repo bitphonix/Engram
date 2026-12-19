@@ -11,7 +11,7 @@ Every technical decision you make with AI tools. Every rejected alternative. Eve
 [![CI](https://github.com/bitphonix/Engram/actions/workflows/ci.yml/badge.svg)](https://github.com/bitphonix/Engram/actions/workflows/ci.yml)
 [![Tests](https://img.shields.io/badge/tests-64%20passing-10b981?style=flat-square)](https://github.com/bitphonix/Engram/actions)
 [![Python](https://img.shields.io/badge/python-3.11-3b82f6?style=flat-square)](https://python.org)
-[![License](https://img.shields.io/badge/license-MIT-f97316?style=flat-square)](LICENSE)
+[![License](https://img.shields.io/badge/license-AGPL--3.0-f97316?style=flat-square)](LICENSE)
 [![LangGraph](https://img.shields.io/badge/agents-langgraph-a78bfa?style=flat-square)](https://langchain-ai.github.io/langgraph/)
 [![Neo4j](https://img.shields.io/badge/graph-neo4j_auradb-34d399?style=flat-square)](https://neo4j.com/cloud/aura)
 
@@ -275,7 +275,7 @@ Good decisions solidify. Bad ones fade. No manual intervention required.
 flowchart TD
     subgraph Capture["Capture Layer"]
         MCP["MCP Server<br/>(Claude Code, Cursor, VS Code)"]
-        CLI["CLI / Manual Paste<br/>enrgam capture"]
+        CLI["CLI / Manual Paste<br/>engram capture"]
     end
 
     subgraph Pipeline["LangGraph Extraction Pipeline"]
